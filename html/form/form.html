@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+    <style>
+      input[type="submit"]
+      {background-color: darkgreen;
+       border: 0cap;
+       padding: 10px 15px;
+       border-radius: 13cap;}
+       input[type="radio"]
+       {
+        background-color: rgb(122, 9, 187);
+        border-radius: 13cap;
+       }
+       .form-container{
+        width: 400px;
+        margin: auto;
+        border: 2px solid black;
+        padding: 20px;
+        box-shadow: 10px 10px 5px rgb(4, 121, 8);
+       }
+    </style>
+</head>
+<body>
+<div class="form-container">
+    <form>
+        <title>registration form</title>
+        <label name="name" > full name</label>
+        <input type="text" id="name" required placeholder="enter your name"/> <br/><br/>
+        <label name="email">Email</label>
+        <input type="email" id="xyz@gmail.com" required placeholder="enter your email"/><br/><br/>
+        <label name="password">Password</label>
+        <input type="password" id="password" required placeholder="enter your password"/><br/><br/>
+        <radio name="gender">
+            <label name="male">Male</label>
+            <input type="radio" id="male"/>
+            <label name="female">Female</label>
+            <input type="radio" id="female"/>
+            <label name="others">others</label>
+            <input type="radio" id="others"/><br><br/>
+        </radio>
+        <br/><br/>
+        
+        <input type="submit" value="submit"/>
+    </form>
+</div>
+</body>
+</html>

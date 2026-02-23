@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Notion Style Hero</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background:linear-gradient(45deg,#ffb36b,#4f79ff);
+    padding:40px;
+}
+
+.main-card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-right{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.black-btn{
+    background:black;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:40px;
+}
+
+.left{
+    width:50%;
+}
+
+.left h1{
+    font-size:70px;
+    margin:0;
+}
+
+.left p{
+    color:gray;
+    margin:20px 0;
+}
+
+.buttons button{
+    padding:12px 20px;
+    border:none;
+    margin-right:10px;
+}
+
+.blue{
+    background:#2d7ff9;
+    color:white;
+}
+
+.light{
+    background:#e8f0ff;
+}
+
+.brands{
+    margin-top:20px;
+    color:gray;
+}
+
+.right img{
+    width: 200px;
+}
+</style>
+
+<body>
+
+<div class="main-card">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">
+            <b>Notion</b>
+        </div>
+
+        <ul class="menu">
+            <li>Features</li>
+            <li>Teams</li>
+            <li>Workspace</li>
+            <li>Customers</li>
+            <li>Pricing</li>
+        </ul>
+
+        <div class="nav-right">
+            <span>Request a demo</span>
+            <span>Log in</span>
+            <button class="black-btn">Get Notion free</button>
+        </div>
+
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+
+        <!-- LEFT -->
+        <div class="left">
+
+            <h1>
+                Build <br>
+                something <br>
+                beautiful.
+            </h1>
+
+            <p>
+                Notion helps you and your team get more
+                done with peace of mind.
+            </p>
+
+            <div class="buttons">
+                <button class="blue">Download Notion</button>
+                <button class="light">Request a demo</button>
+            </div>
+
+            <div class="brands">
+                AWS &nbsp;&nbsp; NETFLIX &nbsp;&nbsp; headspace &nbsp;&nbsp; Figma
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT -->
+        <div class="right">
+            <img src="notion.jpg">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

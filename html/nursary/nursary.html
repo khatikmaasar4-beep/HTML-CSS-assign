@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petal & Root</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: "Jost", sans-serif;
+    background: #111827; /* dark background */
+    color: #f3f4f6;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(17,24,39,0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #1f2937;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    color: #34d399;
+}
+
+nav a {
+    margin: 0 16px;
+    text-decoration: none;
+    color: #e5e7eb;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #34d399;
+}
+
+.cart {
+    background: #34d399;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #111827;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.cta {
+    background: #f59e0b;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    color: #111827;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background: #fbbf24;
+}
+
+/* FILTERS */
+.filters {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.filter {
+    border: none;
+    background: #1f2937;
+    padding: 10px 18px;
+    border-radius: 20px;
+    margin: 5px;
+    color: #e5e7eb;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter.active,
+.filter:hover {
+    background: #34d399;
+    color: #111827;
+}
+
+/* GRID */
+.grid {
+    column-count: 4;
+    column-gap: 20px;
+    padding: 20px 60px;
+}
+
+.card {
+    background: #1f2937;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.img-wrap {
+    position: relative;
+}
+
+.img-wrap img {
+    width: 100%;
+    display: block;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.heart {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #111827;
+    border: none;
+    border-radius: 50%;
+    padding: 8px;
+    color: #34d399;
+    cursor: pointer;
+}
+
+.tag {
+    background: #374151;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin: 10px;
+    display: inline-block;
+    color: #34d399;
+}
+
+.card h3 {
+    margin: 10px;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.card p {
+    margin: 10px;
+    color: #d1d5db;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.price-row button {
+    border: none;
+    background: #f59e0b;
+    color: #111827;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #0f172a;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-right: 10px;
+}
+
+.newsletter button {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #34d399;
+    color: #111827;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111827;
+    color: #9ca3af;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .grid { column-count: 2; }
+}
+
+@media (max-width: 600px) {
+    .grid { column-count: 1; }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Petal & Root</div>
+    <nav>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Care Guide</a>
+    </nav>
+    <button class="cart">Cart</button>
+</header>
+
+<section class="hero">
+    <h1>Grow beauty from root to bloom</h1>
+    <button class="cta">Explore Plants</button>
+</section>
+
+<section class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="perennials">Perennials</button>
+    <button class="filter" data-filter="annuals">Annuals</button>
+</section>
+
+<section class="grid">
+
+    <div class="card" data-category="perennials">
+        <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+            <button class="heart">♡</button>
+        </div>
+        <span class="tag">Perennials</span>
+        <h3>English Lavender</h3>
+        <p>Calming fragrance and silvery foliage.</p>
+        <div class="price-row">
+            <span>$12</span>
+            <button>Add</button>
+        </div>
+    </div>
+
+    <div class="card" data-category="annuals">
+        <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51">
+            <button class="heart">♡</button>
+        </div>
+        <span class="tag">Annuals</span>
+        <h3>Sunflower</h3>
+        <p>Bright golden faces that follow the sun.</p>
+        <div class="price-row">
+            <span>$9</span>
+            <button>Add</button>
+        </div>
+    </div>
+
+</section>
+
+<section class="newsletter">
+    <h2>Join our garden journal</h2>
+    <input type="email" placeholder="Email address">
+    <button>Subscribe</button>
+</section>
+
+<footer>
+    © 2026 Petal & Root
+</footer>
+
+<script>
+const filters = document.querySelectorAll(".filter");
+const cards = document.querySelectorAll(".card");
+
+filters.forEach(btn => {
+    btn.addEventListener("click", () => {
+        document.querySelector(".filter.active").classList.remove("active");
+        btn.classList.add("active");
+
+        const category = btn.dataset.filter;
+
+        cards.forEach(card => {
+            if (category === "all" || card.dataset.category === category) {
+                card.style.display = "inline-block";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    });
+});
+
+document.querySelectorAll(".heart").forEach(btn => {
+    btn.addEventListener("click", e => {
+        e.stopPropagation();
+        btn.textContent = btn.textContent === "♡" ? "♥" : "♡";
+    });
+});
+</script>
+
+</body>
+</html>
